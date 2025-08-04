@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch#18</title>
+</head>
+<body>
+    <h1>Ch#18</h1>
+    <h2>for loops</h2>
+    <p id="demo"></p>
+    <script>
+        //loop use when we have to repeat for multiple times
+        //loop is for array and array is for loop
+        //i is index number
+        for(let i = 0 ; i < 4 ; i++){
+            console.log(i);
+            document.write(i,'<br>')
+        }
+
+        document.write('<br>')
+
+        //reverse table
+        for(let j = 10 ; j >= 1 ; j--){
+            console.log('2' + '*' + j + '=' + 2*j);
+            document.write('2' + '*' + j + '=' + 2*j ,'<br>')
+        }
+
+        document.write('<br>')
+
+        //table method 1
+        for(let k = 1 ; k <= 10 ; k++){
+            console.log('2' + '*' + k + '=' + 2*k);
+            document.write('2' + '*' + k + '=' + 2*k ,'<br>')
+        }
+
+        document.write('<br>')
+
+        //table method 2
+        let number = 5
+        for(let k = 1 ; k <= 10 ; k++){
+            console.log(`${number}*${k}=${number*k}`);
+            document.write(`${number}*${k}=${number*k}` , '<br>')
+        }
+
+        document.write('<br>')
+
+        //example  method 1
+        let cars = ['BMW' , 'Volvo' , 'Mehran' , 'Civic']
+        for(let c=0 ; c<cars.length ; c++){
+            console.log(cars[c]);
+            document.write(cars[c],'<br>')
+        }
+
+        document.write('<br>')
+
+        //example  method 2
+        // initialization , condition, increement/decreement
+        const cars1=["BMW","Volvo","Audi","Fort"];
+        let text="";
+        for(let i=0;i<cars1.length;i++){
+            text+=cars1[i]+"<br>";
+        }
+
+        document.getElementById("demo").innerHTML=text;
+
+        //example
+        for(let e = 1 ; e <= 20 ; e++){
+            if(e%2 == 0){
+                console.log(e + " is Even")
+                document.write(e + '<br>' + " is Even")
+            }
+            else{
+                console.log(e + " is Odd")
+                document.write(e + '<br>' + " is Odd")
+            }
+        }
+    </script>
+</body>
+</html>

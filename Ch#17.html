@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch#17</title>
+</head>
+<body>
+    <h1>Ch#17</h1>
+    <h2>Arrays: Removing, inserting, and extracting elements</h2>
+    <script>
+        //shift remove first      no value
+        //unshift insert first         have value
+
+        //return means jo operation perform kia us ka result kia hy
+
+        //example
+        let fruits1 = ['Banana' , 'Apple' , 'Orange']
+        fruits1.shift();
+        console.log(fruits1);
+
+        //example
+        let fruits2 = ['Banana' , 'Apple' , 'Orange']
+        fruits1.unshift('Grapes');              //we can add multiple values
+        console.log(fruits1);
+
+        //splice (index# , delete count , update value)
+        let fruits3 = ['Banana' , 'Apple' , 'Orange']
+        fruits3.splice(2,1,'Grapes','pineapple');              //we can add multiple values
+        console.log(fruits3);
+
+        //splice (index# , delete count , update value)
+        let fruits4 = ['Banana' , 'Apple' , 'Orange']
+        fruits4.splice(2,0,'Grapes','pineapple');              //we can add multiple values
+        console.log(fruits4);
+
+        //slice use to prevent original array as it make copy of array and change in it
+        //slice (start index # , end index # but +1 like want to stop on 5 so we write 6 means we tell length)
+        //always store slice means copy of array in a new variable
+        let fruits5 = ['Banana' , 'Apple' , 'Orange','Grapes','pineapple']
+        let fruitsSliced = fruits5.slice(1,4);              //we can add multiple values
+        console.log(fruitsSliced);
+
+        //copy string by value
+        name = "hira"
+        var copy = name
+        copy = "sana"
+        console.log(copy);
+        console.log(name);
+
+        //copy array by reference
+        var arr = ["hira", "sana"]
+        var copyArr = arr
+        copyArr[0] = "raziya"
+        console.log(arr);
+        console.log(copyArr)
+
+        // Explanation:
+        //Primitive copy (name and copy) works independently. Changing copy doesn’t affect name.
+        //Reference copy (arr and copyArr) point to the same array in memory. So changing copyArr affects arr too.
+
+    </script>
+</body>
+</html>

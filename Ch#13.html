@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch#13</title>
+</head>
+<body>
+    <h1>Ch#13</h1>
+    <h2>Testing sets of conditions</h2>
+    <script>
+        //&& and operator
+        //|| or operator
+        //! not operator
+
+        //conditional chaining means multiple condition this is else if where we check multiple conditions
+
+        //|| or stop on first conditon if true
+        //|| stop on second condition if first condition is false but second is true
+        //in short or operator stop whenever it get true
+
+        console.log(false||0||'hi');            // result is hi as both first condition are falsi values means they give false
+
+        //&& stop on last condition if true it check all condition to be true
+        //&& stop on first condition if false
+
+        console.log(true && false && 0 && '');          // result is false as second condition is false 
+        //when && operator stop in multiple condition if give the value where it stop
+
+        console.log(true && 0 && "");                   // result is zero as second condition is false 
+        console.log(true && "sana" && false && 0 && ''); // result is false 
+        
+        //example
+        let userInput = +prompt('Enter your age :');
+        if(userInput > 18 && userInput < 30){
+            alert('You are allowed');
+            console.log('You are allowed')
+        }
+        else{
+            alert('You are not allowed')
+            console.log('You are not allowed')
+        }
+        
+        //exapmle
+        let age = +prompt('Enter your age :')
+        if(age <= 100 && age >= 10){
+            if(age >= 80){
+                alert('Slow Walking')
+                console.log('Slow Walking')
+            }
+            else if(age >= 50){
+                alert('Walking')
+                console.log('Walking')
+            }
+            else if(age >= 30){
+                alert('Running')
+                console.log('Running')
+            }
+            else if(age >= 20){
+                alert('Gym Training')
+                console.log('Gym Training')
+            }
+            else{
+            alert('Exercise')
+            console.log('Exercise')
+        }
+        }
+        else{
+            alert('No')
+            console.log('No')
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch#14</title>
+</head>
+<body>
+    <h1>Ch#14</h1>
+    <h2>if statements nested</h2>
+    <script>
+        //nested if mein agar pehli condition hi false hy to if ky block ky inside nahi jy ga balky else block chaly ga no
+        //agar condition true hy to if ky inside , nested if mein jo conditions hein wo check kary ga agar koi caondition true hy to wo chli gi warna nested if ky andar wala else chaly ga 
+        let age = +prompt('Enter your age :')
+        if(age <= 100 && age >= 10){
+            if(age >= 80){
+                alert('Slow Walking')
+                console.log('Slow Walking')
+            }
+            else if(age >= 50){
+                alert('Walking')
+                console.log('Walking')
+            }
+            else if(age >= 30){
+                alert('Running')
+                console.log('Running')
+            }
+            else if(age >= 20){
+                alert('Gym Training')
+                console.log('Gym Training')
+            }
+            else{
+            alert('Exercise')
+            console.log('Exercise')
+        }
+        }
+        else{
+            alert('No')
+            console.log('No')
+        }
+    </script>
+</body>
+</html>

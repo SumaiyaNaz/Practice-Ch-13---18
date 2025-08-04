@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch#15</title>
+</head>
+<body>
+    <h1>Ch#15</h1>
+    <h2>Arrays</h2>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    <p id="demo6"></p>
+    <script>
+        //Array is a datatype which store multiple values either of same type or different datatype
+        //Array name is always plural
+        //lenght is the number of elemets in array  (n)
+        //index is the position of element in array (n-1)
+        //array type is not array its type is object
+
+        //example
+        let fruits = ['Banana' , 'Apple' , 'Orange']       //length 3    ,   index 0,1,2
+        console.log(fruits);                               //show all fruits
+        console.log(fruits[1]);                            //give apple as its on index 1
+        console.log(typeof(fruits));                       //type of array is object
+        console.log(fruits.length);                        //give length of array
+        console.log(fruits.at(2))                          //give value at index 2 orange
+        console.log(fruits.join('*'))                      //join * between array
+        console.log(fruits.includes('grapes'))             //check if element is present or not give true or false 
+        console.log(fruits.sort())                         //sort array in assending order
+        console.log(fruits.reverse())                      //reverse the array completely
+        let change  = fruits.toString();                   //convert array data type into string data type
+        console.log(typeof(change));                       //now type of fruits is string
+        
+        //example   change value of array using index
+        let fruits1 = ['Banana' , 'Apple' , 'Orange']
+        fruits1[1] = 'Grapes';
+        console.log(fruits1);                               //now on index 1 value will be grapes instead of apple as we update value so it change
+
+        //exapmle    add element in last of index 
+        let fruits2 = ['Banana' , 'Apple' , 'Orange']
+        fruits2[3] = 'Grapes';
+        console.log(fruits2);                               //now grapes will agg in index 3 means in last
+        
+        //exapmle    add element in last of index 
+        let fruits3 = ['Banana' , 'Apple' , 'Orange']
+        fruits3[5] = 'Grapes';
+        console.log(fruits3);                               //now grapes will agg in index 5 means in last but index 3 and 4 will be empty
+
+        //exapmle    add element in last of index 
+        let fruits4 = ['Banana' , 'Apple' , 'Orange']
+        console.log(fruits4[5]);                               //now it show undefined as index 5 has no value
+
+        //example
+        // Add data in empty array
+        const colors = [];
+        colors[0] = "Black";
+        colors[1] = "White";
+        colors[2] = "Yellow";
+        colors[3] = "Blue";
+
+        document.getElementById('demo2').innerHTML = colors;
+
+        colors[1] = "Pink";  // Update index 1
+        document.getElementById('demo3').innerHTML = colors;
+
+        // Extract second element
+        document.getElementById('demo4').innerHTML = colors[2];
+
+        // Find size of array
+        let sizeOfArray = colors.length;
+        document.write("Size of array of colors is: " + sizeOfArray + "<br>");
+
+        // Different type of arrays
+        const info = ["Zainab", 20, "BBSUL", true];
+        document.getElementById('demo5').innerHTML = info;
+
+        // Add data in array on index 6
+        colors[6] = "Purple";
+        document.getElementById('demo6').innerHTML = colors;
+
+        // Array functions
+        // 1 - length
+        // 2 - toString
+        // 3 - push
+        // 4 - pop
+    </script>
+</body>
+</html>
